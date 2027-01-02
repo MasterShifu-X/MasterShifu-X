@@ -11,9 +11,7 @@
 - 🔍 Interested in SOC Operations & Threat Hunting
 - 🛡️ Building cybersecurity labs and security automation projects
 - 🐧 Linux & Detection Engineering enthusiast
-- 📡 Exploring BLE Security Systems
 - 🤖 Interested in AI-assisted Security Tools
-- ♿ Developing accessibility-focused technology projects
 
 ---
 
