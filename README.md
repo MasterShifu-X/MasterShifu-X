@@ -55,9 +55,7 @@
 - 🛡️ SOC Threat Detection Lab
 - 📊 SIEM Log Monitoring
 - 🐧 Linux Security Monitoring
-- 📡 BLE Security System
 - 🤖 Security Automation Projects
-- ♿ Accessibility-Focused Technology
 
 ---
 
